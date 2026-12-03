@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cli-task-manager-capstone"
+version = "1.0.0"
+description = "A command-line task manager backed by a JSON file"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+task-manager = "task_manager:main"
+
+[tool.setuptools]
+py-modules = ["task_manager"]
